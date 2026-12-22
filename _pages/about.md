@@ -62,6 +62,19 @@ please refer to [google scholar](https://scholar.google.com/citations?user=1s5SS
 <table style="MARGIN-BOTTOM: 10px; FONT-SIZE: 13px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: left; WIDTH: 98%; BACKGROUND-COLOR: #f6fbfe">
   <tbody>
   <tr>
+    <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 60px; BACKGROUND-COLOR: #e2eff9"><a href="https://arxiv.org/pdf/2607.22771" target="_blank"><img src="./images/pdf.png" width="100" height="100"></a></td>
+    <td><span class="title" style="FONT-WEIGHT: bold">When Do Cheap Probes Predict Expensive Training? Probing 3D-CT Encoders for Text Generation</span>
+      <br> <b>Renjie Liang</b>, Zijian Xu, Jinqian Pan, Chengkun Sun, Zhengkang Fan, Shawn Li, You Qin, Mei Liu, Jie Xu
+    <br>ICLR 2027&nbsp;&nbsp;
+  </td>
+  </tr>
+ </tbody>
+</table>
+
+
+<table style="MARGIN-BOTTOM: 10px; FONT-SIZE: 13px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: left; WIDTH: 98%; BACKGROUND-COLOR: #f6fbfe">
+  <tbody>
+  <tr>
     <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 60px; BACKGROUND-COLOR: #e2eff9"><a href="https://arxiv.org/pdf/2609.31788" target="_blank"><img src="./images/pdf.png" width="100" height="100"></a></td>
     <td><span class="title" style="FONT-WEIGHT: bold">SelfCue: Making a 3D CT Report Generator Say What It Already Knows</span>
       <br> <b>Renjie Liang</b>, Yang Yang, Jinqian Pan, Zhengkang Fan, Chengkun Sun, Jie Xu
@@ -77,19 +90,6 @@ please refer to [google scholar](https://scholar.google.com/citations?user=1s5SS
   <tr>
     <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 60px; BACKGROUND-COLOR: #e2eff9"><a href="https://arxiv.org/pdf/2608.00345" target="_blank"><img src="./images/pdf.png" width="100" height="100"></a></td>
     <td><span class="title" style="FONT-WEIGHT: bold">ORCA: ORgan-Centroid Aggregation for Training-Free 3D CT Visual Token Compression</span>
-      <br> <b>Renjie Liang</b>, Zijian Xu, Jinqian Pan, Chengkun Sun, Zhengkang Fan, Shawn Li, You Qin, Mei Liu, Jie Xu
-    <br>arXiv 2026&nbsp;&nbsp;
-  </td>
-  </tr>
- </tbody>
-</table>
-
-
-<table style="MARGIN-BOTTOM: 10px; FONT-SIZE: 13px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: left; WIDTH: 98%; BACKGROUND-COLOR: #f6fbfe">
-  <tbody>
-  <tr>
-    <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 60px; BACKGROUND-COLOR: #e2eff9"><a href="https://arxiv.org/pdf/2607.22771" target="_blank"><img src="./images/pdf.png" width="100" height="100"></a></td>
-    <td><span class="title" style="FONT-WEIGHT: bold">When Do Cheap Probes Predict Expensive Training? Probing 3D-CT Encoders for Text Generation</span>
       <br> <b>Renjie Liang</b>, Zijian Xu, Jinqian Pan, Chengkun Sun, Zhengkang Fan, Shawn Li, You Qin, Mei Liu, Jie Xu
     <br>arXiv 2026&nbsp;&nbsp;
   </td>
